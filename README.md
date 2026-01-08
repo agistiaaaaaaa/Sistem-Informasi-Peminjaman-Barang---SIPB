@@ -43,4 +43,4 @@ Berikut adalah fitur-fitur yang sudah saya implementasikan di project ini:
     *   **Petugas**: `petugas` / `password`
 
 ---
-*Project ini dikerjakan dengan penuh semangat dan kopi. Mohon koreksinya Pak/Bu Dosen kalau masih ada bug kecil. Terima kasih!* 🙏
+*Project ini dikerjakan dengan penuh semangat hmm. Mohon koreksinya Pak jihad Dosen kalau masih ada kekurangan. Terima kasih!* 🙏
