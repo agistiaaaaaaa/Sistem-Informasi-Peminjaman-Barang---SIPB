@@ -1,7 +1,7 @@
 # Laporan Project SIPB (Sistem Informasi Peminjaman Barang)
 
 **Nama Project:** Sistem Informasi Peminjaman Barang (SIPB)  
-**Diajukan Untuk:** Memenuhi Tugas Mata Kuliah Pemrograman Web / Tugas Akhir  
+**Diajukan Untuk:** Memenuhi Tugas Mata Kuliah Aplikasi Berbasis Platform 
 
 ---
 
