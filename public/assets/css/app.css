@@ -1,0 +1,292 @@
+body {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    background: #f5f7fb;
+}
+
+/* =============================================
+   BRAND / LOGO
+   ============================================= */
+.brand-link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 56px;
+    padding: 8px 12px !important;
+}
+.brand-link .brand-image {
+    max-height: 40px;
+    width: auto;
+    margin: 0;
+    border-radius: 4px;
+    transition: max-height 0.2s ease;
+}
+
+.nav-sidebar .nav-link.active {
+    background: #0d6efd;
+    color: #fff;
+}
+.nav-sidebar .nav-link:hover {
+    background: rgba(13, 110, 253, 0.12);
+    color: #e5e9f2;
+}
+.nav-header {
+    color: #9aa0ab !important;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+.card {
+    border: 1px solid #eef1f6;
+    border-radius: 10px;
+}
+.table th, .table td {
+    vertical-align: middle;
+}
+.badge-status {
+    padding: 0.45em 0.75em;
+    border-radius: 999px;
+    font-weight: 600;
+    text-transform: capitalize;
+}
+.badge-status.dipinjam {
+    background: #fff3cd;
+    color: #b58100;
+}
+.badge-status.dikembalikan {
+    background: #d1f4e0;
+    color: #0f7a3f;
+}
+.login-page {
+    background: radial-gradient(circle at 20% 20%, #e8f0ff, #f5f7fb 45%);
+}
+.login-card {
+    border-radius: 14px;
+    box-shadow: 0 14px 40px rgba(22, 34, 51, 0.08);
+}
+.content-header h4 {
+    font-weight: 700;
+}
+.small-box {
+    border-radius: 12px;
+}
+
+/* =============================================
+   SIDEBAR COLLAPSE - COMPLETELY DISABLE HOVER EXPAND
+   ============================================= */
+
+/* Force sidebar width to stay 4.6rem in collapsed mode - ALL states */
+.sidebar-collapse .main-sidebar,
+.sidebar-collapse .main-sidebar:hover,
+.sidebar-collapse .main-sidebar:focus,
+.sidebar-collapse .main-sidebar:active,
+.sidebar-collapse.sidebar-mini .main-sidebar,
+.sidebar-collapse.sidebar-mini .main-sidebar:hover,
+.sidebar-mini.sidebar-collapse .main-sidebar,
+.sidebar-mini.sidebar-collapse .main-sidebar:hover,
+body.sidebar-mini.sidebar-collapse .main-sidebar,
+body.sidebar-mini.sidebar-collapse .main-sidebar:hover {
+    width: 4.6rem !important;
+    min-width: 4.6rem !important;
+    max-width: 4.6rem !important;
+    overflow: visible !important;
+}
+
+/* Allow overflow for tooltip visibility */
+.sidebar-collapse .main-sidebar .sidebar,
+.sidebar-collapse .main-sidebar:hover .sidebar {
+    overflow: visible !important;
+}
+
+.sidebar-collapse .main-sidebar .nav-sidebar,
+.sidebar-collapse .main-sidebar:hover .nav-sidebar {
+    overflow: visible !important;
+}
+
+/* Brand link in collapsed mode */
+.sidebar-collapse .brand-link {
+    padding: 8px 0 !important;
+    justify-content: center !important;
+    min-height: 56px !important;
+}
+
+/* Logo always visible when sidebar expanded */
+.brand-link .brand-image {
+    opacity: 1;
+    visibility: visible;
+    max-height: 40px;
+    transition: opacity 0.25s ease, visibility 0.25s ease, max-height 0.25s ease;
+}
+
+/* Hide logo when sidebar collapsed */
+.sidebar-collapse .brand-link .brand-image {
+    opacity: 0 !important;
+    visibility: hidden !important;
+    max-height: 0 !important;
+}
+
+/* Show logo on hover over sidebar when collapsed */
+.sidebar-collapse .main-sidebar:hover .brand-link .brand-image {
+    opacity: 1 !important;
+    visibility: visible !important;
+    max-height: 30px !important;
+}
+
+/* Hide nav headers */
+.sidebar-collapse .nav-header,
+.sidebar-collapse .main-sidebar:hover .nav-header {
+    display: none !important;
+    visibility: hidden !important;
+}
+
+/* Hide nav link text completely */
+.sidebar-collapse .nav-sidebar .nav-link > p,
+.sidebar-collapse .main-sidebar:hover .nav-sidebar .nav-link > p,
+.sidebar-collapse .nav-sidebar > .nav-item .nav-link p,
+.sidebar-collapse .main-sidebar:hover .nav-sidebar > .nav-item .nav-link p {
+    display: none !important;
+    visibility: hidden !important;
+    width: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    opacity: 0 !important;
+}
+
+/* Center icons */
+.sidebar-collapse .nav-sidebar .nav-link,
+.sidebar-collapse .main-sidebar:hover .nav-sidebar .nav-link {
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+    text-align: center !important;
+    padding: 12px 0 !important;
+    width: 100% !important;
+}
+
+.sidebar-collapse .nav-sidebar .nav-link .nav-icon,
+.sidebar-collapse .main-sidebar:hover .nav-sidebar .nav-link .nav-icon {
+    margin: 0 !important;
+    font-size: 1.15rem !important;
+}
+
+/* Content wrapper adjustment */
+.sidebar-collapse .content-wrapper,
+.sidebar-collapse .main-footer {
+    margin-left: 4.6rem !important;
+}
+
+/* Main header adjustment */
+.sidebar-collapse .main-header {
+    margin-left: 4.6rem !important;
+}
+
+/* =============================================
+   SIDEBAR LOGOUT AT BOTTOM
+   ============================================= */
+.sidebar-logout {
+    border-top: 1px solid rgba(255,255,255,0.1);
+    margin-top: auto;
+}
+.sidebar-logout .nav-item {
+    position: relative;
+}
+
+/* =============================================
+   CUSTOM TOOLTIP FOR SIDEBAR ICONS
+   ============================================= */
+.nav-sidebar .nav-item,
+.sidebar-logout .nav-item {
+    position: relative;
+}
+
+.sidebar-tooltip {
+    position: fixed;
+    background: #1f2937;
+    color: #fff;
+    padding: 8px 14px;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 500;
+    white-space: nowrap;
+    z-index: 999999;
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transition: opacity 0.15s ease, visibility 0.15s ease;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+.sidebar-tooltip::before {
+    content: '';
+    position: absolute;
+    left: -6px;
+    top: 50%;
+    transform: translateY(-50%);
+    border: 6px solid transparent;
+    border-right-color: #1f2937;
+}
+
+#sidebarTooltip {
+    position: fixed;
+    background: #1f2937;
+    color: #fff;
+    padding: 8px 14px;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 500;
+    white-space: nowrap;
+    z-index: 1000000;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-50%);
+    transition: opacity 0.15s ease, visibility 0.15s ease, top 0.1s ease, left 0.1s ease;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+#sidebarTooltip.active {
+    opacity: 1;
+    visibility: visible;
+}
+#sidebarTooltip::before {
+    content: '';
+    position: absolute;
+    left: -6px;
+    top: 50%;
+    transform: translateY(-50%);
+    border: 6px solid transparent;
+    border-right-color: #1f2937;
+}
+
+/* Hide tooltip when sidebar is expanded */
+body:not(.sidebar-collapse) .sidebar-tooltip {
+    display: none !important;
+}
+
+/* =============================================
+   MOBILE FRIENDLY LAYOUT (Peminjam)
+   ============================================= */
+.mobile-card-list {
+    display: grid;
+    gap: 12px;
+}
+.mobile-card-list .card {
+    border-radius: 10px;
+}
+
+@media (max-width: 992px) {
+    body:not(.sidebar-collapse) .content-wrapper,
+    body:not(.sidebar-collapse) .main-footer,
+    body:not(.sidebar-collapse) .main-header {
+        margin-left: 0 !important;
+    }
+    .card {
+        border-radius: 10px;
+    }
+    .content-wrapper {
+        padding: 12px;
+    }
+    .content-header .container-fluid,
+    .content .container-fluid {
+        padding-left: 0;
+        padding-right: 0;
+    }
+    .btn {
+        border-radius: 10px;
+    }
+}
